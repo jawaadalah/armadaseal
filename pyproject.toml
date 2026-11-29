@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "armadaseal"
+version = "1.0.0"
+description = "Prove a fleet of servers still agrees — collect sealed state snapshots per host, compute the consensus, and name every server that drifted on packages, configs, ports, services or sysctls. Single-file Python, stdlib only, no LLM, no API key."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+keywords = ["cli", "fleet", "servers", "drift-detection", "consensus", "devops", "verification", "developer-tools"]
+classifiers = [
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Software Development :: Testing",
+]
+
+[project.urls]
+Homepage = "https://github.com/jawaadalah/armadaseal"
+Repository = "https://github.com/jawaadalah/armadaseal"
+
+[project.scripts]
+armadaseal = "armadaseal:main"
+
+[tool.setuptools]
+py-modules = ["armadaseal", "selftest"]
